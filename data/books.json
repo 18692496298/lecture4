@@ -1,0 +1,12 @@
+[
+  { "id": "B001", "title": "Dart 语言基础", "author": "张伟", "category": "编程语言", "borrowCount": 42 },
+  { "id": "B002", "title": "Flutter 实战", "author": "李娜", "category": "移动开发", "borrowCount": 37 },
+  { "id": "B003", "title": "HTTP 权威指南", "author": "David Gourley", "category": "计算机网络", "borrowCount": 15 },
+  { "id": "B004", "title": "SQL 必知必会", "author": "Ben Forta", "category": "数据库", "borrowCount": 28 },
+  { "id": "B005", "title": "深入浅出 Dart 异步", "author": "王强", "category": "编程语言", "borrowCount": 51 },
+  { "id": "B006", "title": "Flutter 布局精讲", "author": "赵敏", "category": "移动开发", "borrowCount": 33 },
+  { "id": "B007", "title": "Git 团队协作", "author": "刘洋", "category": "软件工程", "borrowCount": 25 },
+  { "id": "B008", "title": "JSON 数据交换实战", "author": "陈静", "category": "计算机网络", "borrowCount": 19 },
+  { "id": "B009", "title": "SQLite 移动端存储", "author": "孙磊", "category": "数据库", "borrowCount": 12 },
+  { "id": "B010", "title": "软件工程与规范", "author": "周涛", "category": "软件工程", "borrowCount": 21 }
+]
