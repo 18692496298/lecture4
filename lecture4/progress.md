@@ -1,6 +1,7 @@
 # 第4课进度报告：Dart 异步与 JSON 解析（async_json）
 
-> 课程：软件开发综合实践 · 2026秋　姓名：姚文婷　日期：2026-10-14
+> 课程：移动应用软件开发实训 · 2026秋　姓名：姚文婷　日期：2026-12-02
+> 仓库：https://github.com/18692496298/lecture4 （本报告位于 `lecture4/progress.md`，代码位于仓库根目录）
 > 项目：`async_json`（异步 IO + JSON 解析 + 统计）
 > 说明：本项目由 TraeCode（AI）辅助生成代码与报告框架，本人完成运行验证、调试与核对（AI 使用详情见第七节）。
 
@@ -20,9 +21,9 @@
 
 ## 三、过程记录
 
-1. `dart create async_json --template console`，`dart pub add path` 成功（pubspec.lock 生成）；手工创建 `data/books.json`（10 本书、5 个类目）→ 提交 bebbc9b；
-2. 步骤二：编写 `lib/book.dart`（Book 模型 + reqStr/reqInt 取值工具 + toJson）与 `lib/library.dart`（loadBooks + 3 个统计函数）、`bin/async_json.dart`（async main 顺序 await）；`dart run` 输出正确 → 提交 00cff07；
-3. 步骤三：替换模板测试为 6 用例套件；临时改名 books.json 实测文件缺失路径后恢复；`dart test` 6/6 全绿、`dart analyze` No issues → 提交 9eca827；
+1. `dart create async_json --template console`，`dart pub add path` 成功（pubspec.lock 生成）；手工创建 `data/books.json`（10 本书、5 个类目）→ 提交 797c3a7；
+2. 步骤二：编写 `lib/book.dart`（Book 模型 + reqStr/reqInt 取值工具 + toJson）与 `lib/library.dart`（loadBooks + 3 个统计函数）、`bin/async_json.dart`（async main 顺序 await）；`dart run` 输出正确 → 提交 0a821b1；
+3. 步骤三：替换模板测试为 6 用例套件；临时改名 books.json 实测文件缺失路径后恢复；`dart test` 6/6 全绿、`dart analyze` No issues → 提交 bfaa14a；
 4. 撰写本报告与 answers.md 存入 lecture4/。
 
 ## 四、关键代码
@@ -59,7 +60,7 @@ file.readAsString().then((raw) {
 
 ## 五、检查点结果
 
-- [x] 步骤一/二/三各一次提交，说明清晰（git log：bebbc9b / 00cff07 / 9eca827）
+- [x] 步骤一/二/三各一次提交，说明清晰（git log：797c3a7 / 0a821b1 / bfaa14a）
 - [x] `dart run` 正确输出总数、各类目数量、借阅 Top3（手算核对：平均类目 2 本、Top1=51）
 - [x] `dart test` 全绿（6/6：正常 3 + 异常 3）
 - [x] 文件缺失/字段缺失/类型错误均为可读提示，进程不崩溃
